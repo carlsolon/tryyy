@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\project_it13\\adminaccounts.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|solutionrelative:project_it13\\adminaccounts.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|c:\\cyber\\project_of_it16\\finalproject_of_it16\\project_it13\\adminaccounts.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|solutionrelative:project_it13\\adminaccounts.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\project_it13\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|solutionrelative:project_it13\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\project_it13\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|solutionrelative:project_it13\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\project_it13\\admincashier.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|solutionrelative:project_it13\\admincashier.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|PROJECT_IT13||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\project_it13\\admindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|solutionrelative:project_it13\\admindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\project_it13\\admindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BB3BA666-116C-4AAC-8304-B7B533637DE6}|PROJECT_IT13\\PROJECT_IT13.vbproj|solutionrelative:project_it13\\admindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.vb",
+              "DocumentMoniker": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\Login.vb",
+              "RelativeDocumentMoniker": "PROJECT_IT13\\Login.vb",
+              "ToolTip": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\Login.vb",
+              "RelativeToolTip": "PROJECT_IT13\\Login.vb",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAEwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-19T18:12:44.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminCashier.vb",
+              "DocumentMoniker": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminCashier.vb",
+              "RelativeDocumentMoniker": "PROJECT_IT13\\AdminCashier.vb",
+              "ToolTip": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminCashier.vb",
+              "RelativeToolTip": "PROJECT_IT13\\AdminCashier.vb",
+              "ViewState": "AgIAAM4BAAAAAAAAAAAqwNoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-19T14:54:57.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PROJECT_IT13",
+              "DocumentMoniker": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\PROJECT_IT13.vbproj",
+              "RelativeDocumentMoniker": "PROJECT_IT13\\PROJECT_IT13.vbproj",
+              "ToolTip": "C:\\cyber\\solon\\DEC23-COFFEE-PASS\\PROJECT_IT13\\PROJECT_IT13.vbproj*",
+              "RelativeToolTip": "..\\..\\solon\\DEC23-COFFEE-PASS\\PROJECT_IT13\\PROJECT_IT13.vbproj*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-03-19T14:23:10.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminAccounts.vb",
+              "DocumentMoniker": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminAccounts.vb",
+              "RelativeDocumentMoniker": "PROJECT_IT13\\AdminAccounts.vb",
+              "ToolTip": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminAccounts.vb",
+              "RelativeToolTip": "PROJECT_IT13\\AdminAccounts.vb",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAcwGcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-19T13:57:19.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminAccounts.vb [Design]",
+              "DocumentMoniker": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminAccounts.vb",
+              "RelativeDocumentMoniker": "PROJECT_IT13\\AdminAccounts.vb",
+              "ToolTip": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminAccounts.vb [Design]",
+              "RelativeToolTip": "PROJECT_IT13\\AdminAccounts.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-03-19T13:57:17.35Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.vb [Design]",
+              "DocumentMoniker": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\Login.vb",
+              "RelativeDocumentMoniker": "PROJECT_IT13\\Login.vb",
+              "ToolTip": "C:\\cyber\\solon\\DEC23-COFFEE-PASS\\PROJECT_IT13\\Login.vb [Design]",
+              "RelativeToolTip": "..\\..\\solon\\DEC23-COFFEE-PASS\\PROJECT_IT13\\Login.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-23T06:48:23.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminDashboard.vb",
+              "DocumentMoniker": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminDashboard.vb",
+              "RelativeDocumentMoniker": "PROJECT_IT13\\AdminDashboard.vb",
+              "ToolTip": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminDashboard.vb",
+              "RelativeToolTip": "PROJECT_IT13\\AdminDashboard.vb",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-23T07:57:55.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminDashboard.vb [Design]",
+              "DocumentMoniker": "C:\\cyber\\Project_of_IT16\\FinalProject_of_IT16\\PROJECT_IT13\\AdminDashboard.vb",
+              "RelativeDocumentMoniker": "PROJECT_IT13\\AdminDashboard.vb",
+              "ToolTip": "C:\\cyber\\solon\\DEC23-COFFEE-PASS\\PROJECT_IT13\\AdminDashboard.vb [Design]",
+              "RelativeToolTip": "..\\..\\solon\\DEC23-COFFEE-PASS\\PROJECT_IT13\\AdminDashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-23T07:57:54.816Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
