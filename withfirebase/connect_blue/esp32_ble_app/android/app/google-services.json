@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "55180040386",
+    "project_id": "confortnap-599ca",
+    "storage_bucket": "confortnap-599ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55180040386:android:17346be537dea2c426035b",
+        "android_client_info": {
+          "package_name": "com.example.esp32_ble_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6541qK7SuLRurbzETyfOlmnQRkkjbBWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
